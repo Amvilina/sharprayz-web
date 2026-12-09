@@ -72,6 +72,9 @@ content:
           - name: instagramUrl
             label: "Ссылка Instagram"
             type: string
+          - name: MaxUrl
+            label: "Ссылка Max"
+            type: string
 
       - name: order
         label: Заказы на почту
