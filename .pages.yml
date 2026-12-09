@@ -75,7 +75,6 @@ content:
           - name: maxUrl
             label: "Ссылка Мах"
             type: string
-            
 
       - name: order
         label: Заказы на почту
